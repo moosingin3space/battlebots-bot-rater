@@ -1,0 +1,10 @@
+default_provider = "keychain"
+
+[providers.keychain]
+type = "keychain"
+service = "battlebots-bot-rater"
+prefix = "battelbots-bot-rater"
+
+[secrets]
+BRIGHTDATA_API_KEY= { provider = "keychain", value = "BRIGHTDATA_API_KEY" }
+OPENAI_API_KEY= { provider = "keychain", value = "OPENAI_API_KEY" }
